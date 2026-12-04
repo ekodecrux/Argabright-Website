@@ -83,7 +83,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate }) => {
             className="hidden sm:inline-flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-[#6D28D9] to-[#4F46E5] px-4.5 py-2.5 text-xs font-semibold text-white shadow-sm transition-all duration-150 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-700 whitespace-nowrap shrink-0 cursor-pointer"
           >
             <CalendarCheck className="h-3.5 w-3.5" />
-            <span>Book Campus Demo</span>
+            <span>Book Demo</span>
           </button>
 
           <button
@@ -136,7 +136,7 @@ export const Header: React.FC<HeaderProps> = ({ activePage, onNavigate }) => {
               className="mt-2 flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#6D28D9] to-[#4F46E5] px-4 py-2.5 text-sm font-semibold text-white transition-all hover:brightness-110 cursor-pointer"
             >
               <CalendarCheck className="h-4 w-4" />
-              <span>Book Campus Demo</span>
+              <span>Book Demo</span>
             </button>
           </nav>
         </div>
