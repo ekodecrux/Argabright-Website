@@ -1,4 +1,5 @@
 import React from 'react';
+import brandLogoImg from '../assets/images/argabright_logo.png';
 
 interface BrandLogoProps {
   className?: string;
@@ -23,7 +24,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   return (
     <span className={`inline-flex items-center shrink-0 ${className}`}>
       <img
-        src="./assets/aistudio/Transparent_794a6518.png"
+        src={brandLogoImg}
         alt="argabright Education ERP"
         referrerPolicy="no-referrer"
         className={`${heightClass} w-auto object-contain select-none`}

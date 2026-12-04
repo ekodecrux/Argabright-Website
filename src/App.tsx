@@ -30,7 +30,7 @@ export default function App() {
   const navigate = (page: PageRoute) => {
     setActivePage(page);
     if (window.location.hash !== `#${page}`) {
-      window.history.pushState(null, '', `#${page}`);
+      window.location.hash = `#${page}`;
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
