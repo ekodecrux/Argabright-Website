@@ -25,5 +25,21 @@
   <body class="text-slate-900 antialiased selection:bg-violet-200/70 selection:text-slate-900">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      (function () {
+        var devScript = document.querySelector('script[src="/src/main.tsx"]');
+        if (!devScript) return;
+        function fallbackToDist() {
+          var root = document.getElementById('root');
+          if (root && root.children.length === 0) {
+            window.location.replace('./dist/index.html' + window.location.hash);
+          }
+        }
+        devScript.addEventListener('error', fallbackToDist);
+        window.addEventListener('DOMContentLoaded', function () {
+          setTimeout(fallbackToDist, 1500);
+        });
+      })();
+    </script>
   </body>
 </html>
