@@ -23,7 +23,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   return (
     <span className={`inline-flex items-center shrink-0 ${className}`}>
       <img
-        src="/assets/aistudio/Transparent_794a6518.png"
+        src="./assets/aistudio/Transparent_794a6518.png"
         alt="argabright Education ERP"
         referrerPolicy="no-referrer"
         className={`${heightClass} w-auto object-contain select-none`}

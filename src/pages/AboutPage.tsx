@@ -14,6 +14,7 @@ import {
 import { PageRoute, PastelTone } from '../types';
 import { ResilientImage } from '../components/ResilientImage';
 import { CORE_VALUES, WHY_CHOOSE_ITEMS } from '../data/erpData';
+import aboutCampusTeamImg from '../assets/images/about_indian_campus_team_1796206992115.jpg';
 
 interface AboutPageProps {
   onNavigate: (page: PageRoute) => void;
@@ -96,7 +97,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <div className="lg:col-span-6">
               <div className="h-full overflow-hidden rounded-2xl border border-violet-300/70 bg-transparent p-2">
                 <ResilientImage
-                  src="/src/assets/images/about_indian_campus_team_1796206992115.jpg"
+                  src={aboutCampusTeamImg}
                   alt="Educators, school administrators, and argabright software specialists collaborating on campus ERP workflows"
                   fallbackTitle="argabright Campus Implementation Team"
                   fallbackTone="mint"

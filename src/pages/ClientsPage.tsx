@@ -15,6 +15,7 @@ import {
 import { CaseStudy, InstitutionCategory, PageRoute, PastelTone } from '../types';
 import { ResilientImage } from '../components/ResilientImage';
 import { CASE_STUDIES, CLIENT_LOGOS, TESTIMONIALS } from '../data/erpData';
+import principalPortraitImg from '../assets/images/indian_principal_portrait_1796369055427.jpg';
 
 interface ClientsPageProps {
   onNavigate: (page: PageRoute) => void;
@@ -111,7 +112,7 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({ onNavigate }) => {
           <div className="grid grid-cols-1 items-stretch gap-8 overflow-hidden rounded-2xl border border-violet-300/70 bg-transparent lg:grid-cols-12">
             <div className="lg:col-span-5">
               <ResilientImage
-                src="/src/assets/images/indian_principal_portrait_1796369055427.jpg"
+                src={principalPortraitImg}
                 alt="CBSE school principal standing in her campus office"
                 fallbackTitle="Principal · Vidyapeeth Public School"
                 fallbackTone="lavender"

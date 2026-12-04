@@ -40,7 +40,7 @@
 
   body {
     color: #020617;
-    background-image: url('/assets/aistudio/Pastel_Coastal_Waves_Abstract_Background__1__f21f2b9b.png');
+    background-image: url('./assets/images/coastal_waves_bg.png');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
