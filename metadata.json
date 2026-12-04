@@ -1,0 +1,8 @@
+{
+  "name": "Agrabright — Education ERP",
+  "description": "Unified Education ERP for CBSE, ICSE, State Board schools, colleges, and trusts—covering admissions, UPI fee management, NEP 2020 exams, HR payroll, library, transport, and UDISE+ reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
